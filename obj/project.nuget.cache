@@ -1,0 +1,13 @@
+{
+  "version": 2,
+  "dgSpecHash": "VFaXO2iHPOU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\ddenhartigh\\AppData\\Roaming\\Claude-Work\\scratch-workspaces\\9efc3765-2878-4751-8821-20bff4d71a8e\\aeb00a1d-23fb-4364-9c2b-f10052daf513\\scratch-2026-12-16-462079\\SpotifyAdMuter\\SpotifyAdMuter.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\ddenhartigh\\.nuget\\packages\\microsoft.net.illink.tasks\\8.0.34\\microsoft.net.illink.tasks.8.0.34.nupkg.sha512",
+    "C:\\Users\\ddenhartigh\\.nuget\\packages\\microsoft.netcore.app.runtime.win-x64\\8.0.34\\microsoft.netcore.app.runtime.win-x64.8.0.34.nupkg.sha512",
+    "C:\\Users\\ddenhartigh\\.nuget\\packages\\microsoft.windowsdesktop.app.runtime.win-x64\\8.0.34\\microsoft.windowsdesktop.app.runtime.win-x64.8.0.34.nupkg.sha512",
+    "C:\\Users\\ddenhartigh\\.nuget\\packages\\microsoft.aspnetcore.app.runtime.win-x64\\8.0.34\\microsoft.aspnetcore.app.runtime.win-x64.8.0.34.nupkg.sha512"
+  ],
+  "logs": []
+}
